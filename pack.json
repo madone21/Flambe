@@ -1,0 +1,10 @@
+{
+  "name": "Flambae",
+  "description": "Flambaes song from dispatch",
+  "author": "madone21",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": true,
+  "ignore": [],
+  "mappings": {}
+}
